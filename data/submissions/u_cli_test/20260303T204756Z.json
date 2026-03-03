@@ -1,0 +1,32 @@
+{
+  "userId": "u_cli_test",
+  "username": "cli_tester",
+  "submittedAt": "2026-03-03T20:50:00Z",
+  "clientVersion": "1.0.0",
+  "points": [
+    {
+      "date": "2026-03-02",
+      "tool": "codex",
+      "totalTokens": 180000,
+      "inputTokens": 70000,
+      "outputTokens": 90000,
+      "cacheReadTokens": 20000
+    },
+    {
+      "date": "2026-03-03",
+      "tool": "codex",
+      "totalTokens": 260000,
+      "inputTokens": 100000,
+      "outputTokens": 130000,
+      "cacheReadTokens": 30000
+    },
+    {
+      "date": "2026-03-03",
+      "tool": "gemini",
+      "totalTokens": 140000,
+      "inputTokens": 60000,
+      "outputTokens": 70000,
+      "cacheReadTokens": 10000
+    }
+  ]
+}
