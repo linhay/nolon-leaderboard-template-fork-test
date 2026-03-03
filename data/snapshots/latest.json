@@ -1,13 +1,114 @@
 {
-  "version": "local-4f53cda18c2b",
-  "generatedAt": "1970-01-01T00:00:00Z",
-  "referenceDate": "1970-01-01",
+  "version": "local-95ad9492b1ae",
+  "generatedAt": "2026-03-03T20:50:00Z",
+  "referenceDate": "2026-03-03",
   "rankings": {
     "overall": {
-      "daily": [],
-      "7d": [],
-      "rising": []
+      "daily": [
+        {
+          "rank": 1,
+          "userId": "u_cli_test",
+          "username": "cli_tester",
+          "displayName": "cli_tester",
+          "value": 400000,
+          "delta": 220000,
+          "lastUpdated": "2026-03-03T20:50:00Z"
+        }
+      ],
+      "7d": [
+        {
+          "rank": 1,
+          "userId": "u_cli_test",
+          "username": "cli_tester",
+          "displayName": "cli_tester",
+          "value": 580000,
+          "delta": 220000,
+          "lastUpdated": "2026-03-03T20:50:00Z"
+        }
+      ],
+      "rising": [
+        {
+          "rank": 1,
+          "userId": "u_cli_test",
+          "username": "cli_tester",
+          "displayName": "cli_tester",
+          "value": 400000,
+          "delta": 220000,
+          "lastUpdated": "2026-03-03T20:50:00Z"
+        }
+      ]
     },
-    "byTool": {}
+    "byTool": {
+      "codex": {
+        "daily": [
+          {
+            "rank": 1,
+            "userId": "u_cli_test",
+            "username": "cli_tester",
+            "displayName": "cli_tester",
+            "value": 260000,
+            "delta": 80000,
+            "lastUpdated": "2026-03-03T20:50:00Z"
+          }
+        ],
+        "7d": [
+          {
+            "rank": 1,
+            "userId": "u_cli_test",
+            "username": "cli_tester",
+            "displayName": "cli_tester",
+            "value": 440000,
+            "delta": 80000,
+            "lastUpdated": "2026-03-03T20:50:00Z"
+          }
+        ],
+        "rising": [
+          {
+            "rank": 1,
+            "userId": "u_cli_test",
+            "username": "cli_tester",
+            "displayName": "cli_tester",
+            "value": 260000,
+            "delta": 80000,
+            "lastUpdated": "2026-03-03T20:50:00Z"
+          }
+        ]
+      },
+      "gemini": {
+        "daily": [
+          {
+            "rank": 1,
+            "userId": "u_cli_test",
+            "username": "cli_tester",
+            "displayName": "cli_tester",
+            "value": 140000,
+            "delta": 140000,
+            "lastUpdated": "2026-03-03T20:50:00Z"
+          }
+        ],
+        "7d": [
+          {
+            "rank": 1,
+            "userId": "u_cli_test",
+            "username": "cli_tester",
+            "displayName": "cli_tester",
+            "value": 140000,
+            "delta": 140000,
+            "lastUpdated": "2026-03-03T20:50:00Z"
+          }
+        ],
+        "rising": [
+          {
+            "rank": 1,
+            "userId": "u_cli_test",
+            "username": "cli_tester",
+            "displayName": "cli_tester",
+            "value": 140000,
+            "delta": 140000,
+            "lastUpdated": "2026-03-03T20:50:00Z"
+          }
+        ]
+      }
+    }
   }
 }
